@@ -4,6 +4,9 @@
 
 Contact: erkamyaman35@gmail.com
 
+> [!IMPORTANT]
+> **No crypto token.** This project has no coin or token, and never will. Any token using its name or mine (for example on pump.fun) is not mine: I did not create it, I don't endorse it, and I take no money from it. Don't buy it.
+
 ## Open source in numbers
 
 Numbers as of 2026-12-09.
