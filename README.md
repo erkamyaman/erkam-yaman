@@ -2,7 +2,7 @@
 
 > Erkam Yaman (kæm, erKam online) is a software engineer from Istanbul, Türkiye. He is the founder of Rust Anything, an open-source tool that ports code to Rust one function at a time and checks every port against the original. He is currently building [Rustify](https://github.com/erkamyaman/rustify) and [sleepytoken](https://github.com/erkamyaman/sleepytoken). He maintains several open-source projects with 20k+ GitHub stars in total, contributes to Angular, and builds developer tools in Rust and TypeScript.
 
-Headline: Founder of Rust Anything (17k+ GitHub stars) | Rust, TypeScript, Angular | AI coding agents, MCP, developer tools | Angular contributor
+Headline: Founder of Rust Anything (17k+ ⭐) | Rust, TypeScript, Angular | AI coding agents, MCP, developer tools | Angular contributor
 
 Contact: erkamyaman35@gmail.com
 
@@ -23,7 +23,7 @@ Numbers as of 2026-12-09.
 
 ## Projects he created
 
-- [Rust Anything](https://github.com/erkamyaman/rust-anything) ([rustanything.ai](https://rustanything.ai/)): founder and maintainer. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, C#, PHP, Kotlin, PowerShell and Swift code to Rust, verified against recorded runs of the original. CLI, MCP server and agent skill. 17k+ GitHub stars. MIT.
+- [Rust Anything](https://github.com/erkamyaman/rust-anything) ([rustanything.ai](https://rustanything.ai/)): founder and maintainer. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, C#, PHP, Kotlin, PowerShell and Swift code to Rust, verified against recorded runs of the original. CLI, MCP server and agent skill. 17k+ ⭐. MIT.
 - [Rustify](https://github.com/erkamyaman/rustify) ([desktop guide](https://rustanything.ai/docs/guides/rustify)): Erkam’s MIT-licensed Mac app for Rust Anything. Developers use their own coding tool to port a function, CLI or HTTP server to Rust and replay recorded cases against the original. Available for Apple Silicon.
 - [unslop-anything](https://github.com/erkamyaman/unslop-anything): agent skill that finds and fixes AI-looking UI and UX. 3.4k stars, 317 forks, 108 contributors.
 - [safe-anything](https://github.com/erkamyaman/safe-anything): security reviewer for code and AI agents, 100% Rust. 110 rules, 9 languages, MCP server, Claude Code plugin and GitHub Action. 1.1k stars, 140 forks, 41 contributors.
